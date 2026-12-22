@@ -69,8 +69,8 @@
       "lines": [
         {
           "t": 565,
-          "clean": "This is the idea of in-protocol PBS: moving this systemic part of a system into the protocol. In the in-protocol PBS design, the protocol becomes the broker and is the one that guarantees that if deals go south, the [proposer] is still compensated for it.",
-          "caption": "this is kind of the idea of in protocol PBS is moving this systemic part of a system into the protocol so in the in protocol PBS design the protocol becomes the broker and is the one that guarantees that if deals go south The Proposal is still compensated for it",
+          "clean": "This is the idea of in-protocol PBS: moving this systemic part of a system into the protocol. In the in-protocol PBS design, the protocol becomes the broker and is the one that guarantees that if deals go south, the proposer is still compensated for it.",
+          "caption": "this is kind of the idea of in protocol PBS is moving this systemic part of a system into the protocol so in the in protocol PBS design the protocol becomes the broker and is the one that guarantees that if deals go south The Proposer is still compensated for it",
           "chunks": [
             {
               "ord": 13,
@@ -80,19 +80,19 @@
             {
               "ord": 14,
               "t": 607,
-              "raw": "PBS design the protocol becomes the broker and is the one that guarantees that if deals go south The Proposal is still compensated for it"
+              "raw": "PBS design the protocol becomes the broker and is the one that guarantees that if deals go south The Proposer is still compensated for it"
             }
           ]
         },
         {
           "t": 607,
-          "clean": "So the builder in this case, whenever we make a bid, that [bid] is binding: even if they deliver an invalid block or if they don't deliver it at all, they would have to pay the [proposer] up to the bid that they had made.",
-          "caption": "so the Builder in this case whenever we make a bid that bit is binding even if they deliver an invalid block or if they don't deliver it at all they would have to pay the proposal up to the bid that they had made",
+          "clean": "So the builder in this case, whenever we make a bid, that bid is binding: even if they deliver an invalid block or if they don't deliver it at all, they would have to pay the proposer up to the bid that they had made.",
+          "caption": "so the Builder in this case whenever we make a bid that bid is binding even if they deliver an invalid block or if they don't deliver it at all they would have to pay the proposer up to the bid that they had made",
           "chunks": [
             {
               "ord": 14,
               "t": 607,
-              "raw": "so the Builder in this case whenever we make a bid that bit is binding even if they deliver an invalid block or if they don't deliver it at all they would have to pay the proposal up to the bid that they had made"
+              "raw": "so the Builder in this case whenever we make a bid that bid is binding even if they deliver an invalid block or if they don't deliver it at all they would have to pay the proposer up to the bid that they had made"
             }
           ]
         }
